@@ -1,0 +1,8 @@
+{
+  "name": "SIGNAL/28 — Festival of Sound, Hardware & Spatial Instruments",
+  "description": "Three-day international festival on synthesis, spatial acoustics, hardware craft, and magnetic archives at Kraftwerk Annex, Zurich.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
